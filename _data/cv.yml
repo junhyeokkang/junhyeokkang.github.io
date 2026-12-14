@@ -1,0 +1,135 @@
+cv:
+  name: Junhyeok Kang
+  label: AI Research Scientist
+  location: Seoul, South Korea
+  image: ""
+  summary: >-
+    AI Research Scientist at LG AI Research, specializing in AI for structured
+    data. Ph.D. from KAIST (2024) under Prof. Jae-Gil Lee, focusing on
+    methodologies for sequential data. Research interests include time-series
+    foundation models, AI for structured data, and agentic frameworks.
+
+  social_networks:
+    - network: GitHub
+      username: junhyeokkang
+
+  sections:
+    Experience:
+      - company: LG AI Research
+        position: AI Research Scientist
+        start_date: 2024-11
+        end_date: present
+        highlights:
+          - Full-time. Research on time-series foundation models and agentic frameworks.
+      - company: LG AI Research
+        position: PhD Intern
+        start_date: 2024-08
+        end_date: 2024-11
+        highlights:
+          - Internship. Research on time-series forecasting.
+      - company: Elice
+        position: AI Instructor
+        start_date: 2019-07
+        end_date: 2023-09
+        highlights:
+          - Freelance. Delivered 250+ hours of AI instruction at Samsung Electronics, including executive training.
+      - company: Korea Telecom (KT)
+        position: AI Researcher
+        start_date: 2020-05
+        end_date: 2020-09
+        highlights:
+          - Contract. Developed a predictive model for the self-diagnosis of infectious diseases using cellular trajectories.
+      - company: KAIST
+        position: Graduate Student Researcher
+        start_date: 2018-02
+        end_date: 2024-08
+        highlights:
+          - Full-time. Research on time-series analysis and large-language models.
+          - Lab representative, Data Mining Lab (Apr 2022 – Jun 2024).
+
+    Education:
+      - institution: KAIST
+        area: School of Computing
+        studyType: Ph.D.
+        start_date: 2020-03
+        end_date: 2024-08
+        highlights:
+          - Data Mining Lab (Advisor Jae-Gil Lee)
+          - "Dissertation: Time Series Forecasting via Time-Frequency Domain Analysis"
+      - institution: KAIST
+        area: Graduate School of Data Science
+        studyType: M.S.
+        start_date: 2018-03
+        end_date: 2020-02
+        highlights:
+          - Data Mining Lab (Advisor Jae-Gil Lee)
+          - Formerly, Graduate School of Knowledge Service Engineering
+      - institution: Handong Global University
+        area: School of Global Entrepreneurship and ICT
+        studyType: B.S.
+        start_date: 2012-02
+        end_date: 2018-02
+        highlights:
+          - B.S. in ICT Convergence and B.A. in Management (Double Major), Summa Cum Laude
+
+    Patents:
+      - title: Method and Apparatus of Variate Tokenization for Time Series Forecasting
+        authors:
+          - Lee, J.
+          - Kang, J.
+          - Shin, Y.
+        date: 2024-10-31
+        summary: Korean Patent Application No. 10-2024-0152425
+      - title: Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof
+        authors:
+          - Lee, W.
+          - Kim, S.
+          - Na, J.
+          - Kang, J.
+          - Lee, J.
+        date: 2024-05-03
+        summary: Korean Patent Publication No. 10-2024-0057816
+      - title: Trajectories Embedding Method for Deep Learning and Route Prediction Method Using the Same
+        authors:
+          - Lee, J.
+          - Kang, J.
+          - Kim, M.
+          - Lee, J.
+        date: 2024-03-08
+        summary: Korean Patent No. 10-2647224-0000
+      - title: Method and Apparatus for Predicting Imported Infectious Disease Information Based on Deep Neural Networks
+        authors:
+          - Lee, J.
+          - Kim, M.
+          - Kang, J.
+          - Kim, D.
+          - Song, H.
+          - Min, H.
+          - Nam, Y.
+          - Park, D.
+        date: 2023-01-17
+        summary: US Patent Registration No. US11557401B2
+      - title: Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks
+        authors:
+          - Lee, J.
+          - Kim, M.
+          - Kang, J.
+          - Kim, D.
+          - Song, H.
+          - Min, H.
+          - Nam, Y.
+          - Park, D.
+        date: 2022-01-05
+        summary: Korean Patent No. 10-2349270-0000
+
+    Awards:
+      - title: Best Paper Award, KDD Workshop on Enterprise AI Agents
+        date: 2026
+      - title: Neural Interfaces 2026 Challenge (Track 3 Sleep Onset), 3rd Place, NeurIPS 2026 Brain and Body Workshop
+        date: 2026
+      - title: 1st Prize, Biomedical Object Detection Contest (USD 1,500), AIFactory
+        date: 2020
+      - title: Best Presentation Paper Award, Korea Software Congress
+        date: 2018
+      - title: Summa Cum Laude, Handong Global University
+        date: 2018
