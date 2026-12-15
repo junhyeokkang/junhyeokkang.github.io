@@ -73,54 +73,11 @@ cv:
           - B.S. in ICT Convergence and B.A. in Management (Double Major), Summa Cum Laude
 
     Patents:
-      - title: Method and Apparatus of Variate Tokenization for Time Series Forecasting
-        authors:
-          - Lee, J.
-          - Kang, J.
-          - Shin, Y.
-        date: 2024-10-31
-        summary: Korean Patent Application No. 10-2024-0152425
-      - title: Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof
-        authors:
-          - Lee, W.
-          - Kim, S.
-          - Na, J.
-          - Kang, J.
-          - Lee, J.
-        date: 2024-05-03
-        summary: Korean Patent Publication No. 10-2024-0057816
-      - title: Trajectories Embedding Method for Deep Learning and Route Prediction Method Using the Same
-        authors:
-          - Lee, J.
-          - Kang, J.
-          - Kim, M.
-          - Lee, J.
-        date: 2024-03-08
-        summary: Korean Patent No. 10-2647224-0000
-      - title: Method and Apparatus for Predicting Imported Infectious Disease Information Based on Deep Neural Networks
-        authors:
-          - Lee, J.
-          - Kim, M.
-          - Kang, J.
-          - Kim, D.
-          - Song, H.
-          - Min, H.
-          - Nam, Y.
-          - Park, D.
-        date: 2023-01-17
-        summary: US Patent Registration No. US11557401B2
-      - title: Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks
-        authors:
-          - Lee, J.
-          - Kim, M.
-          - Kang, J.
-          - Kim, D.
-          - Song, H.
-          - Min, H.
-          - Nam, Y.
-          - Park, D.
-        date: 2022-01-05
-        summary: Korean Patent No. 10-2349270-0000
+      - bullet: "**Method and Apparatus of Variate Tokenization for Time Series Forecasting** — Lee, J., Kang, J., Shin, Y. Korean Patent Application No. 10-2024-0152425 (2024)."
+      - bullet: "**Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof** — Lee, W., Kim, S., Na, J., Kang, J., Lee, J. Korean Patent Publication No. 10-2024-0057816 (2024)."
+      - bullet: "**Trajectories Embedding Method for Deep Learning and Route Prediction Method Using the Same** — Lee, J., Kang, J., Kim, M., Lee, J. Korean Patent No. 10-2647224-0000 (2024)."
+      - bullet: "**Method and Apparatus for Predicting Imported Infectious Disease Information Based on Deep Neural Networks** — Lee, J., Kim, M., Kang, J., Kim, D., Song, H., Min, H., Nam, Y., Park, D. US Patent Registration No. US11557401B2 (2023)."
+      - bullet: "**Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks** — Lee, J., Kim, M., Kang, J., Kim, D., Song, H., Min, H., Nam, Y., Park, D. Korean Patent No. 10-2349270-0000 (2022)."
 
     Awards:
       - title: Best Paper Award, KDD Workshop on Enterprise AI Agents

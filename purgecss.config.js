@@ -23,5 +23,18 @@ module.exports = {
     // and page chrome (scroll-progress bar, ToC) bleeds through a zoomed image.
     "medium-zoom-overlay",
     "medium-zoom-image--opened",
+    // Classes injected by JS or only present in gem templates (CV/publications)
+    // that PurgeCSS otherwise strips, breaking list/grid alignment.
+    "list-group",
+    "list-group-item",
+    "list-group-flush",
+    "row-cols-1",
+    "row-cols-md-2",
+    "row-cols-md-3",
+    "col-sm-8",
+    "danger-color-dark",
+    "toc-sidebar",
+    "periodical",
+    "back-to-top",
   ],
 };

@@ -1,0 +1,193 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* ---------------------------------------------------------------------------
+   Local layout fixes (2026-12-15)
+   The al_folio_core 1.0.15 defaults rendered misaligned on this site:
+   translucent navbar, back-to-top under the fixed footer, missing
+   list-group/col-sm-8 styles (Bootstrap compat is off), oversized profile
+   block, pale publication year headings, and CV badge columns that did not
+   line up between sections. These overrides restore stock-looking alignment
+   without redesigning the theme.
+   --------------------------------------------------------------------------- */
+
+body {
+  font-size: 1.05rem;
+}
+
+// Opaque navbar so scrolled text does not ghost through it.
+.navbar {
+  opacity: 1;
+}
+
+// Single, legible theme-toggle glyph instead of the clipped half-sun/moon.
+#light-toggle .fa-half-sun-moon::before {
+  content: "\f042";
+  clip-path: none;
+}
+#light-toggle .fa-half-sun-moon::after {
+  content: none;
+}
+
+// Keep the back-to-top button clear of the fixed footer.
+#back-to-top {
+  bottom: 84px !important;
+  z-index: 1030;
+}
+
+// Smaller, square-cropped profile photo so the bio column does not leave a
+// tall dead zone above the news section.
+@media (min-width: 576px) {
+  .profile {
+    width: 25%;
+  }
+}
+.profile img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.profile .more-info p {
+  display: block;
+}
+
+// News: narrower date gutter (the template hard-codes width: 20%).
+.news table th[scope="row"] {
+  width: 150px !important;
+  white-space: nowrap;
+  padding-right: 1rem;
+}
+
+// Social block: one icon should not render at poster size.
+.social .contact-icons {
+  font-size: 2.2rem;
+}
+
+// Publications: the entry column is col-sm-8 next to the col-sm-2 venue
+// badge, but col-sm-8 has no width in the shipped Tailwind build, and
+// 2 + 8 leaves a sixth of the row empty. Give the entry the remaining width.
+.publications ol.bibliography li .row > .col-sm-8 {
+  flex: 0 0 83.3333%;
+  max-width: 83.3333%;
+  width: 100%;
+  min-height: 1px;
+  padding-left: 15px;
+  padding-right: 15px;
+  position: relative;
+}
+@media (max-width: 575.98px) {
+  .publications ol.bibliography li .row > .col-sm-8 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+.publications .abbr abbr.badge {
+  width: 100%;
+  white-space: normal;
+  line-height: 1.35;
+  padding: 0.35rem 0.25rem;
+}
+.publications h2.bibliography {
+  color: var(--global-text-color-light);
+}
+.publications ol.bibliography li .links a.award.btn {
+  color: var(--global-highlight-color);
+  border-color: var(--global-highlight-color);
+  font-weight: 700;
+}
+.bibsearch-form-input {
+  max-width: 100%;
+}
+
+// CV / generic lists: Bootstrap's list-group styles are absent (compat layer
+// is off), so entries rendered as bulleted lists with stray dots.
+.list-group {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.list-group-item {
+  position: relative;
+  display: block;
+  padding: 0.75rem 0;
+  background-color: transparent;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.list-group-item:last-child {
+  border-bottom: 0;
+}
+
+// CV: align date badges across Experience/Education/Awards and close the
+// oversized gap before entry text.
+.cv .date-column {
+  width: auto;
+  transform: none;
+}
+.cv .row > .col-md-2 {
+  text-align: left;
+  padding-right: 0;
+}
+.cv .badge {
+  white-space: nowrap;
+  display: inline-block;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .cv .ml-md-4 {
+    margin-left: 0.5rem !important;
+  }
+  .cv .items {
+    margin-left: 0.5rem;
+  }
+}
+
+// CV table of contents: slimmer sidebar so the content column lines up
+// closer to the navbar edge.
+@media (min-width: 576px) {
+  .container > .row > .col-sm-3:has(#toc-sidebar) {
+    flex: 0 0 18%;
+    max-width: 18%;
+  }
+  .container > .row > .col-sm-3:has(#toc-sidebar) + .col-sm-9 {
+    flex: 0 0 82%;
+    max-width: 82%;
+  }
+}
+#toc-sidebar {
+  overflow-x: hidden;
+}
+
+// Projects: two cards should fill the row (page uses row-cols-md-2).
+.projects .row-cols-md-2 > * {
+  padding-bottom: 1rem;
+}
