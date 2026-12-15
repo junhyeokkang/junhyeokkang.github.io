@@ -123,12 +123,6 @@ body {
     max-width: 100%;
   }
 }
-.publications .abbr abbr.badge {
-  width: 100%;
-  white-space: normal;
-  line-height: 1.35;
-  padding: 0.35rem 0.25rem;
-}
 .publications h2.bibliography {
   color: var(--global-text-color-light);
 }
@@ -284,12 +278,50 @@ body {
   font-weight: 700;
 }
 
-// Publication thumbnails replace the colored venue badge blocks.
-.publications ol.bibliography li .abbr img.preview,
-.publications ol.bibliography li .abbr figure img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 6px;
+/* Third pass (2026-12-15): no publication figures/badges at all.
+   Entries run full width; venue stays as plain text in the periodical line.
+   Hide the (now empty) abbr column the template still emits and give the
+   entry column the whole row so no empty left gutter remains. */
+.publications ol.bibliography li .row > .col-sm-2.abbr {
+  display: none;
+}
+.publications ol.bibliography li .row > .col-sm-8 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding-left: 15px;
+}
+
+// CV patents: align with the other sections' title column (122px date
+// column + offset) and match their type size instead of running full-width
+// from the card edge in smaller, denser text.
+.cv a#patents + .card .list-group-item {
+  font-size: 1rem;
+}
+@media (min-width: 576px) {
+  .cv a#patents + .card .list-group-item {
+    padding-left: calc(122px + 1.75rem);
+  }
+  .cv a#patents + .card .list-group-item::before {
+    left: calc(122px + 0.5rem);
+  }
+}
+
+// CV TOC: a little wider with single-line labels, so "Contact Information"
+// and "Professional Summary" stop wrapping and the gutter to the cards
+// shrinks. Overrides the 15%/85% split above.
+@media (min-width: 576px) {
+  .container > .row > .col-sm-3:has(#toc-sidebar) {
+    flex: 0 0 19%;
+    max-width: 19%;
+    padding-right: 0.5rem;
+  }
+  .container > .row > .col-sm-3:has(#toc-sidebar) + .col-sm-9 {
+    flex: 0 0 81%;
+    max-width: 81%;
+  }
+}
+#toc-sidebar a,
+#toc-sidebar .nav-link {
+  white-space: nowrap;
+  font-size: 0.88rem;
 }
