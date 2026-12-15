@@ -46,9 +46,15 @@ body {
   font-size: 1.05rem;
 }
 
-// Opaque navbar so scrolled text does not ghost through it.
-.navbar {
-  opacity: 1;
+// Opaque navbar so scrolled text does not ghost through it. The theme sets
+// opacity: .95 on .navbar; a plain .navbar override was not enough on the
+// home page (photo/bio still bled into the strip), so pin background and
+// opacity with ID specificity and !important.
+#navbar.navbar.fixed-top {
+  background-color: var(--global-bg-color) !important;
+  opacity: 1 !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
 // Single, legible theme-toggle glyph instead of the clipped half-sun/moon.
@@ -70,15 +76,21 @@ body {
 // tall dead zone above the news section.
 @media (min-width: 576px) {
   .profile {
-    width: 25%;
+    width: 18%;
+    max-width: 200px;
   }
 }
 .profile img {
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
+.profile .more-info {
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
 .profile .more-info p {
   display: block;
+  margin: 0;
 }
 
 // News: narrower date gutter (the template hard-codes width: 20%).
@@ -190,4 +202,84 @@ body {
 // Projects: two cards should fill the row (page uses row-cols-md-2).
 .projects .row-cols-md-2 > * {
   padding-bottom: 1rem;
+}
+
+/* Second layout pass (2026-12-15): remaining alignment issues. */
+
+// Publications: never split "and N more authors" across lines.
+.publications ol.bibliography li .author .more-authors {
+  white-space: nowrap;
+}
+
+// CV: slimmer TOC column so cards start closer to the column edge, and no
+// visible scrollbar track next to it.
+@media (min-width: 576px) {
+  .container > .row > .col-sm-3:has(#toc-sidebar) {
+    flex: 0 0 15%;
+    max-width: 15%;
+  }
+  .container > .row > .col-sm-3:has(#toc-sidebar) + .col-sm-9 {
+    flex: 0 0 85%;
+    max-width: 85%;
+  }
+}
+#toc-sidebar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+#toc-sidebar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+// CV entries: fixed-width date column with uniform pills, entry text takes
+// the rest, so the gutter and ragged pill edges disappear.
+@media (min-width: 576px) {
+  .cv .list-group-item .row > .date-column,
+  .cv .list-group-item .row > .col-md-2 {
+    flex: 0 0 122px;
+    max-width: 122px;
+    padding-right: 0.75rem;
+  }
+  .cv .list-group-item .row > .col-md-10 {
+    flex: 1 1 0;
+    max-width: none;
+    min-width: 0;
+  }
+}
+.cv .badge {
+  width: 108px;
+  min-width: 108px !important;
+  padding: 0.3rem 0.25rem;
+}
+
+// CV contact table: label column sized to content instead of values being
+// pushed to the far right of a full-width table.
+.cv .card > table.table-cv {
+  width: auto;
+}
+.cv .card > table.table-cv td:first-child {
+  width: 190px;
+  padding-right: 1.5rem;
+  white-space: nowrap;
+}
+
+// CV patents: bullet entries get markers, separators and breathing room,
+// matching the other sections instead of dense run-in paragraphs.
+.cv a#patents + .card .list-group-item {
+  position: relative;
+  padding: 0.65rem 0 0.65rem 1.25rem;
+  line-height: 1.55;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.cv a#patents + .card .list-group:last-child .list-group-item {
+  border-bottom: 0;
+}
+.cv a#patents + .card .list-group-item::before {
+  content: "\2022";
+  position: absolute;
+  left: 0.25rem;
+  color: var(--global-theme-color);
+  font-weight: 700;
 }
