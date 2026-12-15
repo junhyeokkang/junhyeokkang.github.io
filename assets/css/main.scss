@@ -335,3 +335,25 @@ footer {
 #back-to-top {
   bottom: 24px !important;
 }
+
+/* Keyword badges on publication entries (2026-12-15): quiet pills after
+   the venue line, theme-variable colors so dark mode stays legible. */
+.kw-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  font-style: normal;
+}
+.kw-badge {
+  display: inline-block;
+  padding: 0.08rem 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  background-color: var(--global-code-bg-color, rgba(127, 127, 127, 0.08));
+  color: var(--global-text-color-light);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
