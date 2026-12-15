@@ -108,7 +108,7 @@ cv:
           - Sangjun Han
           - Hyeokjun Choe
           - Soonyoung Lee
-        journal: KDD Enterprise AI Agents Workshop (Best Paper Award, Oral)
+        journal: KDD Enterprise AI Agents Workshop (Best Paper Award, Oral, 1st out of 45 submissions)
         date: 2026
         url: https://arxiv.org/abs/2608.03339
       - title: "Channel-wise Retrieval for Multivariate Time Series Forecasting"
@@ -176,6 +176,7 @@ cv:
     Awards:
       - name: Best Paper Award, KDD Enterprise AI Agents Workshop
         date: 2026
+        summary: '"Traceable Multi-Agent System for Knowledge-Based Forecasting" — Oral, ranked 1st out of 45 submissions.'
       - name: Neural Interfaces 2026 Challenge (Track 3 Sleep Onset), 3rd Place, NeurIPS 2026 Brain and Body Workshop
         date: 2026
         summary: Sleep-onset prediction from wearable EEG in the EEG/EMG Foundation Challenge.

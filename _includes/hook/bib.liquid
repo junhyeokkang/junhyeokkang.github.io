@@ -1,3 +1,6 @@
+{%- if entry.award -%}
+  {%- capture entryyear -%}{{ entryyear }} <span class="pub-award">🏆 {{ entry.award }}</span>{%- endcapture -%}
+{%- endif -%}
 {%- if entry.keywords -%}
   {%- capture entryyear -%}{{ entryyear }} <span class="kw-badges">{%- assign kws = entry.keywords | split: "," -%}{%- for kw in kws -%}<span class="kw-badge">{{ kw | strip }}</span>{%- endfor -%}</span>{%- endcapture -%}
 {%- endif -%}

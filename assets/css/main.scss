@@ -439,3 +439,25 @@ h2:has(> a[href="/publications/"]) {
   white-space: normal;
   line-height: 1.35;
 }
+
+/* Award line on publication entries (2026-12-16): the theme hides the
+   award text behind an "Awarded" toggle button, so the hook renders it
+   inline under the venue line instead; hide the toggle and its hidden
+   duplicate. Bold accent text, no colored block. */
+.pub-award {
+  display: block;
+  margin-top: 0.25rem;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--global-highlight-color);
+}
+.publications ol.bibliography li .links a.award.btn,
+.publications ol.bibliography li .award.hidden {
+  display: none;
+}
+/* Note line (Oral / corresponding author / equal contribution) one step
+   darker and semibold so it reads at a glance. */
+.publications ol.bibliography li .periodical + .periodical {
+  font-weight: 600;
+  color: var(--global-text-color);
+}
