@@ -3,17 +3,26 @@
 # Field names must stay RenderCV-style: headline (not label), Summary as a
 # section (not cv.summary), degree (not studyType), award name (not title).
 # The web CV templates read those via _includes/cv/ overrides.
+# Experience entries are ordered by start date, newest first; the web
+# template keeps this order so web and PDF match.
 cv:
   name: Junhyeok Kang
   headline: AI Research Scientist
   location: Seoul, South Korea
+  website: https://junhyeokkang.github.io
   social_networks:
     - network: GitHub
       username: junhyeokkang
+    - network: LinkedIn
+      username: junhyeokkang
+    - network: Google Scholar
+      username: MHuLklEAAAAJ
+    - network: ORCID
+      username: 0009-0006-1569-7447
 
   sections:
     Summary:
-      - AI Research Scientist at LG AI Research, specializing in AI for structured data. Ph.D. from KAIST (2024) under Prof. Jae-Gil Lee, focusing on methodologies for sequential data. Research interests include time-series foundation models, AI for structured data, and agentic frameworks.
+      - AI Research Scientist at LG AI Research working on time-series foundation models, AI for structured data, and agentic frameworks. Ph.D. from KAIST (2024) under Prof. Jae-Gil Lee, with a dissertation on time series forecasting via time-frequency domain analysis. Delivered 355 hours of AI lectures for industry, government, and universities.
 
     Experience:
       - company: LG AI Research
@@ -21,31 +30,33 @@ cv:
         start_date: 2024-11
         end_date: present
         highlights:
-          - Full-time. Research on time-series foundation models and agentic frameworks.
+          - Research on time-series foundation models and agentic frameworks.
+          - Key contributor to EXAONE-Forecast (ranked #1 on the GIFT-Eval zero-shot leaderboard) and EXAONE-Forecast-Agent (ranked #1 on the overall GIFT-Eval leaderboard), as of Aug 2026.
+          - Developed an explainable, event-driven commodity price forecasting model for LG Energy Solution.
       - company: LG AI Research
         position: PhD Intern
         start_date: 2024-08
         end_date: 2024-11
         highlights:
-          - Internship. Research on time-series forecasting.
-      - company: Elice
-        position: AI Instructor
-        start_date: 2019-07
-        end_date: 2023-09
-        highlights:
-          - Freelance. Delivered 250+ hours of AI instruction at Samsung Electronics, including executive training.
+          - Research on time-series forecasting.
       - company: Korea Telecom (KT)
-        position: AI Researcher
+        position: AI Researcher (Contract)
         start_date: 2020-05
         end_date: 2020-09
         highlights:
-          - Contract. Developed a predictive model for the self-diagnosis of infectious diseases using cellular trajectories.
+          - Developed a predictive model for the self-diagnosis of infectious diseases using cellular trajectories.
+      - company: Elice
+        position: AI Instructor (Freelance)
+        start_date: 2019-07
+        end_date: 2023-09
+        highlights:
+          - Delivered 278 hours of AI instruction at Samsung Electronics, including executive training, as part of 355 hours of delivered lectures in total.
       - company: KAIST
         position: Graduate Student Researcher
         start_date: 2018-02
         end_date: 2024-08
         highlights:
-          - Full-time. Research on time-series analysis and large-language models.
+          - Research on time-series analysis and large language models.
           - Lab representative, Data Mining Lab (Apr 2022 – Jun 2024).
 
     Education:
@@ -67,24 +78,107 @@ cv:
           - Formerly, Graduate School of Knowledge Service Engineering
       - institution: Handong Global University
         area: School of Global Entrepreneurship and ICT
-        degree: B.S.
+        degree: B.S. / B.A.
         start_date: 2012-02
         end_date: 2018-02
         highlights:
           - B.S. in ICT Convergence and B.A. in Management (Double Major), Summa Cum Laude
 
+    Selected Publications:
+      - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
+        authors:
+          - Junhyeok Kang
+          - Sangjun Han
+          - Jun Seo
+          - Seunghan Lee
+          - Jaehoon Lee
+          - Dongwan Kang
+          - Minjae Kim
+          - Sungdong Yoo
+          - Tae Yoon Lim
+          - Hwanil Choi
+          - Soonyoung Lee
+          - Wonbin Ahn
+        journal: NeurIPS FMTS Workshop
+        date: 2026
+        url: https://arxiv.org/abs/2610.41100
+      - title: "Traceable Multi-Agent System for Knowledge-Based Forecasting"
+        authors:
+          - Junhyeok Kang
+          - Sangjun Han
+          - Hyeokjun Choe
+          - Soonyoung Lee
+        journal: KDD Enterprise AI Agents Workshop (Best Paper Award, Oral)
+        date: 2026
+        url: https://arxiv.org/abs/2608.03339
+      - title: "Channel-wise Retrieval for Multivariate Time Series Forecasting"
+        authors:
+          - Junhyeok Kang
+          - Jun Seo
+          - Soyeon Park
+          - Sangjun Han
+          - Seohui Bae
+          - Hyeokjun Choe
+          - Soonyoung Lee
+        journal: ICASSP (Oral; corresponding author)
+        date: 2026
+        url: https://arxiv.org/abs/2604.05543
+      - title: "Universal Time-Series Representation Learning: A Survey"
+        authors:
+          - Patara Trirat
+          - Yooju Shin
+          - Junhyeok Kang
+          - Youngeun Nam
+          - Jihye Na
+          - Minyoung Bae
+          - Joeun Kim
+          - Byunghyun Kim
+          - Jae-Gil Lee
+        journal: ACM Computing Surveys
+        date: 2026
+        doi: 10.1145/3817600
+      - title: "VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting"
+        authors:
+          - Junhyeok Kang
+          - Yooju Shin
+          - Jae-Gil Lee
+        journal: AAAI
+        date: 2025
+        url: https://ojs.aaai.org/index.php/AAAI/article/view/33951
+      - title: "Mitigating Source Label Dependency in Time-Series Domain Adaptation under Label Shifts"
+        authors:
+          - Jihye Na
+          - Youngeun Nam
+          - Junhyeok Kang
+          - Jae-Gil Lee
+        journal: KDD
+        date: 2025
+        doi: 10.1145/3711896.3737050
+      - title: "RA-TTA: Retrieval-Augmented Test-Time Adaptation for Vision-Language Models"
+        authors:
+          - Youngjun Lee
+          - Doyoung Kim
+          - Junhyeok Kang
+          - Jihwan Bang
+          - Hwanjun Song
+          - Jae-Gil Lee
+        journal: ICLR
+        date: 2025
+        url: https://openreview.net/forum?id=V3zobHnS61
+
     Patents:
-      - bullet: "**Method and Apparatus of Variate Tokenization for Time Series Forecasting** — Lee, J., Kang, J., Shin, Y. Korean Patent Application No. 10-2024-0152425 (2024)."
-      - bullet: "**Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof** — Lee, W., Kim, S., Na, J., Kang, J., Lee, J. Korean Patent Publication No. 10-2024-0057816 (2024)."
-      - bullet: "**Trajectories Embedding Method for Deep Learning and Route Prediction Method Using the Same** — Lee, J., Kang, J., Kim, M., Lee, J. Korean Patent No. 10-2647224-0000 (2024)."
-      - bullet: "**Method and Apparatus for Predicting Imported Infectious Disease Information Based on Deep Neural Networks** — Lee, J., Kim, M., Kang, J., Kim, D., Song, H., Min, H., Nam, Y., Park, D. US Patent Registration No. US11557401B2 (2023)."
-      - bullet: "**Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks** — Lee, J., Kim, M., Kang, J., Kim, D., Song, H., Min, H., Nam, Y., Park, D. Korean Patent No. 10-2349270-0000 (2022)."
+      - bullet: "**Method and Apparatus of Variate Tokenization for Time Series Forecasting** — Lee, J., **Kang, J.**, Shin, Y. Korean Patent Application No. 10-2024-0152425 (2024)."
+      - bullet: "**Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof** — Lee, W., Kim, S., Na, J., **Kang, J.**, Lee, J. Korean Patent Publication No. 10-2024-0057816 (2024)."
+      - bullet: "**Trajectories Embedding Method for Deep Learning and Route Prediction Method Using the Same** — Lee, J., **Kang, J.**, Kim, M., Lee, J. Korean Patent No. 10-2647224-0000 (2024)."
+      - bullet: "**Method and Apparatus for Predicting Imported Infectious Disease Information Based on Deep Neural Networks** — Lee, J., Kim, M., **Kang, J.**, Kim, D., Song, H., Min, H., Nam, Y., Park, D. US Patent No. US11557401B2 (2023)."
+      - bullet: "**Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks** — Lee, J., Kim, M., **Kang, J.**, Kim, D., Song, H., Min, H., Nam, Y., Park, D. Korean Patent No. 10-2349270-0000 (2022)."
 
     Awards:
-      - name: Best Paper Award, KDD Workshop on Enterprise AI Agents
+      - name: Best Paper Award, KDD Enterprise AI Agents Workshop
         date: 2026
       - name: Neural Interfaces 2026 Challenge (Track 3 Sleep Onset), 3rd Place, NeurIPS 2026 Brain and Body Workshop
         date: 2026
+        summary: Sleep-onset prediction from wearable EEG in the EEG/EMG Foundation Challenge.
       - name: 1st Prize, Biomedical Object Detection Contest (USD 1,500), AIFactory
         date: 2020
       - name: Best Presentation Paper Award, Korea Software Congress
