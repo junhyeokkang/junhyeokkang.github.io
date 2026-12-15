@@ -325,3 +325,13 @@ body {
   white-space: nowrap;
   font-size: 0.88rem;
 }
+
+// No footer bar: Kang asked to remove the copyright / powered-by line.
+// Hide the footer element entirely and drop the back-to-top button to the
+// usual corner position now that the fixed footer is gone.
+footer {
+  display: none !important;
+}
+#back-to-top {
+  bottom: 24px !important;
+}
