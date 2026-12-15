@@ -11,19 +11,19 @@ nav_order: 2
 
 <div class="publications">
 
-## International Conference & Journal
+<h2 class="pub-category">International Conference &amp; Journal</h2>
 
 {% bibliography --query @*[category=international] %}
 
-## Preprints
+<h2 class="pub-category">Preprints</h2>
 
 {% bibliography --query @*[category=preprints] %}
 
-## Tech Reports
+<h2 class="pub-category">Tech Reports</h2>
 
 {% bibliography --query @*[category=techreports] %}
 
-## Domestic Conference & Journal
+<h2 class="pub-category">Domestic Conference &amp; Journal</h2>
 
 {% bibliography --query @*[category=domestic] %}
 
