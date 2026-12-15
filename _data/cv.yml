@@ -1,19 +1,15 @@
 cv:
   name: Junhyeok Kang
-  label: AI Research Scientist
+  headline: AI Research Scientist
   location: Seoul, South Korea
-  image: ""
-  summary: >-
-    AI Research Scientist at LG AI Research, specializing in AI for structured
-    data. Ph.D. from KAIST (2024) under Prof. Jae-Gil Lee, focusing on
-    methodologies for sequential data. Research interests include time-series
-    foundation models, AI for structured data, and agentic frameworks.
-
   social_networks:
     - network: GitHub
       username: junhyeokkang
 
   sections:
+    Summary:
+      - AI Research Scientist at LG AI Research, specializing in AI for structured data. Ph.D. from KAIST (2024) under Prof. Jae-Gil Lee, focusing on methodologies for sequential data. Research interests include time-series foundation models, AI for structured data, and agentic frameworks.
+
     Experience:
       - company: LG AI Research
         position: AI Research Scientist
@@ -50,7 +46,7 @@ cv:
     Education:
       - institution: KAIST
         area: School of Computing
-        studyType: Ph.D.
+        degree: Ph.D.
         start_date: 2020-03
         end_date: 2024-08
         highlights:
@@ -58,7 +54,7 @@ cv:
           - "Dissertation: Time Series Forecasting via Time-Frequency Domain Analysis"
       - institution: KAIST
         area: Graduate School of Data Science
-        studyType: M.S.
+        degree: M.S.
         start_date: 2018-03
         end_date: 2020-02
         highlights:
@@ -66,7 +62,7 @@ cv:
           - Formerly, Graduate School of Knowledge Service Engineering
       - institution: Handong Global University
         area: School of Global Entrepreneurship and ICT
-        studyType: B.S.
+        degree: B.S.
         start_date: 2012-02
         end_date: 2018-02
         highlights:
@@ -80,13 +76,13 @@ cv:
       - bullet: "**Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks** — Lee, J., Kim, M., Kang, J., Kim, D., Song, H., Min, H., Nam, Y., Park, D. Korean Patent No. 10-2349270-0000 (2022)."
 
     Awards:
-      - title: Best Paper Award, KDD Workshop on Enterprise AI Agents
+      - name: Best Paper Award, KDD Workshop on Enterprise AI Agents
         date: 2026
-      - title: Neural Interfaces 2026 Challenge (Track 3 Sleep Onset), 3rd Place, NeurIPS 2026 Brain and Body Workshop
+      - name: Neural Interfaces 2026 Challenge (Track 3 Sleep Onset), 3rd Place, NeurIPS 2026 Brain and Body Workshop
         date: 2026
-      - title: 1st Prize, Biomedical Object Detection Contest (USD 1,500), AIFactory
+      - name: 1st Prize, Biomedical Object Detection Contest (USD 1,500), AIFactory
         date: 2020
-      - title: Best Presentation Paper Award, Korea Software Congress
+      - name: Best Presentation Paper Award, Korea Software Congress
         date: 2018
-      - title: Summa Cum Laude, Handong Global University
+      - name: Summa Cum Laude, Handong Global University
         date: 2018
