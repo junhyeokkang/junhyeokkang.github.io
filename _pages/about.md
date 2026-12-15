@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: AI Research Scientist @ <a href="https://www.lgresearch.ai/">LG AI Research</a>
 
