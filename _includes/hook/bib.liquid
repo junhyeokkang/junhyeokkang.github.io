@@ -1,3 +1,3 @@
 {%- if entry.keywords -%}
-  {%- capture entrytype -%}{{ entrytype }} <span class="kw-badges">{%- assign kws = entry.keywords | split: "," -%}{%- for kw in kws -%}<span class="kw-badge">{{ kw | strip }}</span>{%- endfor -%}</span>{%- endcapture -%}
+  {%- capture entryyear -%}{{ entryyear }} <span class="kw-badges">{%- assign kws = entry.keywords | split: "," -%}{%- for kw in kws -%}<span class="kw-badge">{{ kw | strip }}</span>{%- endfor -%}</span>{%- endcapture -%}
 {%- endif -%}

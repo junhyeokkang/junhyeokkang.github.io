@@ -336,14 +336,14 @@ footer {
   bottom: 24px !important;
 }
 
-/* Keyword badges on publication entries (2026-12-15): quiet pills after
-   the venue line, theme-variable colors so dark mode stays legible. */
+/* Keyword badges on publication entries (2026-12-15): quiet pills on their
+   own line below the venue/year line, theme-variable colors so dark mode
+   stays legible. */
 .kw-badges {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
   gap: 0.3rem;
-  margin-left: 0.5rem;
-  vertical-align: middle;
+  margin: 0.3rem 0 0.1rem;
   font-style: normal;
 }
 .kw-badge {

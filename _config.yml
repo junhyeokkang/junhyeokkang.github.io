@@ -340,7 +340,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Kang]
+  last_name: [Kang, "Kang†"]
   first_name: [Junhyeok]
 
   style: apa
