@@ -1,3 +1,8 @@
+# RenderCV format (validated by the Render a CV workflow, which generates
+# assets/rendercv/rendercv_output/Junhyeok_Kang_CV.pdf).
+# Field names must stay RenderCV-style: headline (not label), Summary as a
+# section (not cv.summary), degree (not studyType), award name (not title).
+# The web CV templates read those via _includes/cv/ overrides.
 cv:
   name: Junhyeok Kang
   headline: AI Research Scientist
