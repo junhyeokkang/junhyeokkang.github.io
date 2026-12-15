@@ -5,7 +5,7 @@ permalink: /projects/
 description: Selected projects.
 nav: true
 nav_order: 3
-display_categories: [work]
+display_categories: [Work]
 horizontal: false
 ---
 

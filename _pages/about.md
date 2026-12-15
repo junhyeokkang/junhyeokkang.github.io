@@ -9,7 +9,6 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>LG AI Research</p>
     <p>Seoul, South Korea</p>
 
 selected_papers: true
@@ -24,4 +23,6 @@ latest_posts:
   enabled: false
 ---
 
-I am an AI Research Scientist at LG AI Research, specializing in AI for structured data. I received my Ph.D. degree from KAIST in August 2024 under the supervision of Prof. [Jae-Gil Lee](http://www.kaistdmlab.org/jaegil), focusing on developing innovative methodologies for sequential data. I also bring extensive teaching expertise, having delivered over 300 hours of AI training for major industry and government institutions, including Samsung Electronics, the National Tax Service, and Statistics Korea.
+I am an AI Research Scientist working on time-series foundation models, AI for structured data, and agentic frameworks. I received my Ph.D. from KAIST in 2024, advised by Prof. [Jae-Gil Lee](https://www.kaistdmlab.org/jaegil), where my dissertation studied time series forecasting through time-frequency domain analysis. I have also delivered 355 hours of AI lectures for Samsung Electronics, the National Tax Service, Statistics Korea, and universities.
+
+**Research interests:** time-series foundation models · AI for structured data · agentic frameworks
