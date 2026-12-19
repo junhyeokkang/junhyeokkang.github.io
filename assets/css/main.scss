@@ -397,7 +397,7 @@ footer {
 }
 .publications ol.bibliography li .author em {
   color: var(--global-text-color);
-  font-weight: 600;
+  font-weight: 400;
 }
 .publications ol.bibliography li .periodical {
   font-size: 0.92rem;
@@ -419,7 +419,7 @@ footer {
 }
 .publications ol.bibliography li .links a.award.btn {
   color: var(--global-highlight-color);
-  font-weight: 700;
+  font-weight: 400;
   text-decoration: none;
 }
 h2:has(> a[href="/news/"]),
@@ -443,12 +443,13 @@ h2:has(> a[href="/publications/"]) {
 /* Award line on publication entries (2026-12-16): the theme hides the
    award text behind an "Awarded" toggle button, so the hook renders it
    inline under the venue line instead; hide the toggle and its hidden
-   duplicate. Bold accent text, no colored block. */
+   duplicate. Accent text with trophy, no colored block, no bold:
+   only paper titles are bold on publication entries. */
 .pub-award {
   display: block;
   margin-top: 0.25rem;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--global-highlight-color);
 }
 .publications ol.bibliography li .links a.award.btn,
@@ -456,8 +457,8 @@ h2:has(> a[href="/publications/"]) {
   display: none;
 }
 /* Note line (Oral / corresponding author / equal contribution) one step
-   darker and semibold so it reads at a glance. */
+   darker than the venue line, regular weight: only titles are bold. */
 .publications ol.bibliography li .periodical + .periodical {
-  font-weight: 600;
+  font-weight: 400;
   color: var(--global-text-color);
 }

@@ -99,7 +99,7 @@ cv:
           - Hwanil Choi
           - Soonyoung Lee
           - Wonbin Ahn
-        journal: ICLR (Poster; also presented at NeurIPS XAI4Science Workshop 2026)
+        journal: ICLR (also presented at NeurIPS XAI4Science Workshop 2026)
         date: 2027
         url: https://arxiv.org/abs/2609.12639
       - title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
@@ -116,7 +116,7 @@ cv:
           - Hwanil Choi
           - Soonyoung Lee
           - Wonbin Ahn
-        journal: ICLR (Poster)
+        journal: ICLR
         date: 2027
         url: https://arxiv.org/abs/2610.16219
       - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
