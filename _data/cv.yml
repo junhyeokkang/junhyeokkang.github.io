@@ -85,6 +85,40 @@ cv:
           - B.S. in ICT Convergence and B.A. in Management (Double Major), Summa Cum Laude
 
     Selected Publications:
+      - title: "Explaining Time Series Forecasting with Horizon-Resolved Attribution"
+        authors:
+          - Seunghan Lee
+          - Jun Seo
+          - Jaehoon Lee
+          - Junhyeok Kang
+          - Sangjun Han
+          - Sungdong Yoo
+          - Minjae Kim
+          - Tae Yoon Lim
+          - Dongwan Kang
+          - Hwanil Choi
+          - Soonyoung Lee
+          - Wonbin Ahn
+        journal: ICLR (Poster; also presented at NeurIPS XAI4Science Workshop 2026)
+        date: 2027
+        url: https://arxiv.org/abs/2609.12639
+      - title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
+        authors:
+          - Seunghan Lee
+          - Jun Seo
+          - Jaehoon Lee
+          - Junhyeok Kang
+          - Sangjun Han
+          - Sungdong Yoo
+          - Minjae Kim
+          - Tae Yoon Lim
+          - Dongwan Kang
+          - Hwanil Choi
+          - Soonyoung Lee
+          - Wonbin Ahn
+        journal: ICLR (Poster)
+        date: 2027
+        url: https://arxiv.org/abs/2610.16219
       - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
         authors:
           - Junhyeok Kang
