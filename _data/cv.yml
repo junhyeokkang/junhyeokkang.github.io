@@ -119,32 +119,6 @@ cv:
         journal: ICLR
         date: 2027
         url: https://arxiv.org/abs/2610.16219
-      - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
-        authors:
-          - Junhyeok Kang
-          - Sangjun Han
-          - Jun Seo
-          - Seunghan Lee
-          - Jaehoon Lee
-          - Dongwan Kang
-          - Minjae Kim
-          - Sungdong Yoo
-          - Tae Yoon Lim
-          - Hwanil Choi
-          - Soonyoung Lee
-          - Wonbin Ahn
-        journal: NeurIPS FMTS Workshop
-        date: 2026
-        url: https://arxiv.org/abs/2610.41100
-      - title: "Traceable Multi-Agent System for Knowledge-Based Forecasting"
-        authors:
-          - Junhyeok Kang
-          - Sangjun Han
-          - Hyeokjun Choe
-          - Soonyoung Lee
-        journal: KDD Enterprise AI Agents Workshop (Best Paper Award, Oral, 1st out of 45 submissions)
-        date: 2026
-        url: https://arxiv.org/abs/2608.03339
       - title: "Channel-wise Retrieval for Multivariate Time Series Forecasting"
         authors:
           - Junhyeok Kang
@@ -171,6 +145,32 @@ cv:
         journal: ACM Computing Surveys
         date: 2026
         doi: 10.1145/3817600
+      - title: "Traceable Multi-Agent System for Knowledge-Based Forecasting"
+        authors:
+          - Junhyeok Kang
+          - Sangjun Han
+          - Hyeokjun Choe
+          - Soonyoung Lee
+        journal: KDD Enterprise AI Agents Workshop (Best Paper Award, Oral, 1st out of 45 submissions)
+        date: 2026
+        url: https://arxiv.org/abs/2608.03339
+      - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
+        authors:
+          - Junhyeok Kang
+          - Sangjun Han
+          - Jun Seo
+          - Seunghan Lee
+          - Jaehoon Lee
+          - Dongwan Kang
+          - Minjae Kim
+          - Sungdong Yoo
+          - Tae Yoon Lim
+          - Hwanil Choi
+          - Soonyoung Lee
+          - Wonbin Ahn
+        journal: NeurIPS FMTS Workshop
+        date: 2026
+        url: https://arxiv.org/abs/2610.41100
       - title: "VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting"
         authors:
           - Junhyeok Kang
@@ -199,7 +199,6 @@ cv:
         journal: ICLR
         date: 2025
         url: https://openreview.net/forum?id=V3zobHnS61
-
     Patents:
       - bullet: "**Method and Apparatus of Variate Tokenization for Time Series Forecasting** — Lee, J., **Kang, J.**, Shin, Y. Korean Patent Application No. 10-2024-0152425 (2024)."
       - bullet: "**Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof** — Lee, W., Kim, S., Na, J., **Kang, J.**, Lee, J. Korean Patent Publication No. 10-2024-0057816 (2024)."
