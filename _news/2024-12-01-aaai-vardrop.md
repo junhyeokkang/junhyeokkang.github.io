@@ -6,4 +6,4 @@ date_approx: true
 related_posts: false
 ---
 
-**VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting** accepted to AAAI 2025.
+🎉 **VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting** accepted to AAAI 2025.

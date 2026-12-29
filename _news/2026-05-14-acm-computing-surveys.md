@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**Universal Time-Series Representation Learning: A Survey** accepted to ACM Computing Surveys.
+📚 **Universal Time-Series Representation Learning: A Survey** accepted to ACM Computing Surveys.

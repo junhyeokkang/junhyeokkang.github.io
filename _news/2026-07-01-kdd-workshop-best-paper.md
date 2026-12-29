@@ -6,4 +6,4 @@ date_approx: true
 related_posts: false
 ---
 
-**Traceable Multi-Agent System for Knowledge-Based Forecasting** accepted to the KDD 2026 Enterprise AI Agents Workshop — Best Paper Award (Oral, 1st out of 45 submissions).
+🏆 **Traceable Multi-Agent System for Knowledge-Based Forecasting** accepted to the KDD 2026 Enterprise AI Agents Workshop — Best Paper Award (Oral, 1st out of 45 submissions).
