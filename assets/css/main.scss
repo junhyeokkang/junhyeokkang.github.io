@@ -487,3 +487,34 @@ h2 { margin-top: 2.2rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(-
 .news table td { padding-top: 0.45rem; padding-bottom: 0.45rem; vertical-align: top; }
 .publications ol.bibliography li { margin-bottom: 1.4rem; }
 a { text-underline-offset: 2px; }
+
+/* CV blocks (2026-12-29): drop the boxed-card look and red date badges.
+   Flat sections separated by whitespace, quiet slate date pills. */
+.cv .card {
+  border: none;
+  background-color: transparent;
+  box-shadow: none;
+  padding: 0.25rem 0 0.75rem !important;
+  margin-top: 0.5rem !important;
+}
+.cv .card-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--global-theme-color);
+  border-bottom: 2px solid var(--global-theme-color);
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.6rem;
+}
+.cv .badge.danger-color-dark {
+  background-color: rgba(51, 82, 110, 0.10) !important;
+  color: var(--global-theme-color) !important;
+  border: 1px solid rgba(51, 82, 110, 0.25);
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+html[data-theme="dark"] .cv .badge.danger-color-dark {
+  background-color: rgba(143, 179, 209, 0.14) !important;
+  border-color: rgba(143, 179, 209, 0.35);
+}
+.cv .list-group-item { padding: 0.9rem 0; }
