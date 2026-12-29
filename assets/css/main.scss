@@ -518,3 +518,11 @@ html[data-theme="dark"] .cv .badge.danger-color-dark {
   border-color: rgba(143, 179, 209, 0.35);
 }
 .cv .list-group-item { padding: 0.9rem 0; }
+
+/* Audit fixes (2026-12-29): award shown once (trophy line), not again as an
+   "Awarded" button + hidden block; capitalize About section headings to
+   match nav; drop the lone "Work" category heading on Projects. */
+.publications .links .award.btn { display: none; }
+.publications .award.hidden { display: none !important; }
+.post article h2 { text-transform: capitalize; }
+.projects h2.category { display: none; }
