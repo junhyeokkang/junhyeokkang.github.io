@@ -29,7 +29,7 @@ cv:
         end_date: present
         highlights:
           - Research on time-series foundation models and agentic frameworks.
-          - Key contributor to EXAONE-Forecast (ranked #1 on the GIFT-Eval zero-shot leaderboard) and EXAONE-Forecast-Agent (ranked #1 on the overall GIFT-Eval leaderboard), as of Aug 2026.
+          - "Key contributor to EXAONE-Forecast (ranked #1 on the GIFT-Eval zero-shot leaderboard) and EXAONE-Forecast-Agent (ranked #1 on the overall GIFT-Eval leaderboard), as of Aug 2026."
           - Developed an explainable, event-driven commodity price forecasting model for LG Energy Solution.
       - company: LG AI Research
         position: PhD Intern
