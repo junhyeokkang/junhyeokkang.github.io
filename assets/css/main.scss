@@ -556,3 +556,9 @@ html[data-theme="dark"] .cv .badge.danger-color-dark {
   border: none;
 }
 .kw-badge { background-color: transparent; padding-left: 0; padding-right: 0.7rem; }
+
+/* Indentation alignment (2026-12-29): entry title, highlights and items
+   share one left edge in the text column; no stray half-rem offsets. */
+.cv .ml-1, .cv .ml-md-4 { margin-left: 0 !important; }
+.cv .items { margin-left: 0 !important; }
+.cv .list-group-item .row { margin-left: 0; margin-right: 0; }

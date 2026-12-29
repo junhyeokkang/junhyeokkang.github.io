@@ -9,7 +9,7 @@ last_name: Kang
 contact_note: >
   Please feel free to contact me for research discussions or potential collaborations!
 description: >
-  AI Research Scientist at LG AI Research. Time-series foundation models,
+  AI Scientist at LG AI Research. Time-series foundation models,
   AI for structured data, and agentic frameworks.
 footer_text: ""
 keywords: time series, foundation models, forecasting, structured data, agentic AI
@@ -135,7 +135,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Junhyeok Kang
-blog_description: AI Research Scientist at LG AI Research
+blog_description: AI Scientist at LG AI Research
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
