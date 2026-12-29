@@ -693,3 +693,10 @@ html[data-theme="dark"] .cv .badge { color: #9a9a9a !important; }
   .cv .date-column { text-align: left !important; }
   .cv .badge { text-align: left; }
 }
+
+/* CV final polish (2026-12-29): visible bullets, black titles,
+   tighter talks/teaching, flush patents. */
+.cv ul.items { list-style: disc !important; }
+.cv ul.items li::marker { color: #aaa; }
+.cv .title a, .cv h6 a { color: var(--global-text-color) !important; }
+.cv .card-text li { line-height: 1.55; }
