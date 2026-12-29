@@ -579,3 +579,23 @@ html[data-theme="dark"] .cv .badge.danger-color-dark {
     max-width: 150px;
   }
 }
+
+/* Date pill alignment v2 (2026-12-29): left-aligned column, smaller
+   quiet date text, no uppercase transform, room to breathe. */
+.cv .date-column {
+  text-align: left !important;
+  padding-right: 1rem;
+}
+.cv .badge {
+  display: block;
+  text-transform: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+@media (min-width: 576px) {
+  .cv .list-group-item .row > .date-column {
+    flex: 0 0 172px;
+    max-width: 172px;
+  }
+}
