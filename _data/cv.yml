@@ -207,6 +207,8 @@ cv:
       - bullet: "**Method and Apparatus for Predicting Confirmed Patients of Infectious Disease Based on Deep Neural Networks** — Lee, J., Kim, M., **Kang, J.**, Kim, D., Song, H., Min, H., Nam, Y., Park, D. Korean Patent No. 10-2349270-0000 (2022)."
 
     Awards:
+      - name: LG Award, LG AI Research
+        date: 2026
       - name: Best Paper Award, KDD Enterprise AI Agents Workshop
         date: 2026
         summary: '"Traceable Multi-Agent System for Knowledge-Based Forecasting" — Oral, ranked 1st out of 45 submissions.'

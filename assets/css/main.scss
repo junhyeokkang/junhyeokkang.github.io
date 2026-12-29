@@ -462,3 +462,28 @@ h2:has(> a[href="/publications/"]) {
   font-weight: 400;
   color: var(--global-text-color);
 }
+
+/* ---------------------------------------------------------------------------
+   Neutral theme + layout polish (2026-12-29, at Kang's request)
+   Replace the stock purple accent with a muted slate navy, soften text
+   contrast, and give the page more breathing room. Font unchanged.
+   --------------------------------------------------------------------------- */
+:root {
+  --global-theme-color: #33526e;
+  --global-hover-color: #33526e;
+  --global-code-bg-color: rgba(51, 82, 110, 0.06);
+  --global-text-color: #1a1d21;
+  --global-text-color-light: #6b7280;
+  --global-divider-color: rgba(0, 0, 0, 0.08);
+}
+html[data-theme="dark"] {
+  --global-theme-color: #8fb3d1;
+  --global-hover-color: #8fb3d1;
+}
+body { line-height: 1.65; }
+.post article p { margin-bottom: 1rem; }
+.profile img { border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.10); }
+h2 { margin-top: 2.2rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--global-divider-color); }
+.news table td { padding-top: 0.45rem; padding-bottom: 0.45rem; vertical-align: top; }
+.publications ol.bibliography li { margin-bottom: 1.4rem; }
+a { text-underline-offset: 2px; }
