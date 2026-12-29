@@ -672,3 +672,24 @@ html[data-theme="dark"] .cv .badge, html[data-theme="dark"] .cv .badge.danger-co
 .cv .items li::marker { color: var(--global-text-color-light); font-size: 0.75em; }
 .cv a { color: var(--global-text-color); }
 .cv h6.title a { color: var(--global-text-color); font-weight: 600; }
+
+/* CV reference-based redesign (2026-12-29, Karpathy/Dupont model):
+   right-aligned quiet grey date rail, one body left edge, modest
+   headings with hairline, whitespace grouping, black links. */
+.cv .card-title { font-size: 1.4rem; font-weight: 700; margin-top: 2.4rem; }
+.cv .list-group-item { padding-top: 0.55rem; padding-bottom: 0.55rem; margin-bottom: 0.7rem; }
+.cv .date-column { text-align: right !important; padding-right: 1.4rem; }
+.cv .badge { text-align: right; color: #888 !important; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+html[data-theme="dark"] .cv .badge { color: #9a9a9a !important; }
+.cv h6.title { font-weight: 700; font-size: 1rem; }
+.cv .items { margin-top: 0.3rem; }
+.cv .items li { margin-bottom: 0.3rem; color: var(--global-text-color); }
+.cv a { text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: 3px; }
+.cv a:hover { text-decoration-color: var(--global-text-color); }
+@media (min-width: 576px) {
+  .cv .list-group-item .row > .date-column { flex: 0 0 178px; max-width: 178px; }
+}
+@media (max-width: 575px) {
+  .cv .date-column { text-align: left !important; }
+  .cv .badge { text-align: left; }
+}
