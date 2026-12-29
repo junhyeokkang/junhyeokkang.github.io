@@ -97,7 +97,7 @@ cv:
           - Hwanil Choi
           - Soonyoung Lee
           - Wonbin Ahn
-        journal: ICLR (also presented at NeurIPS XAI4Science Workshop 2026)
+        journal: ICLR (NeurIPS Workshop on XAI4Science, 2026)
         date: 2027
         url: https://arxiv.org/abs/2609.12639
       - title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
