@@ -547,3 +547,12 @@ ul li::marker, ol li::marker { color: transparent; }
 h1, h2, h3 { letter-spacing: -0.015em; }
 .post-title { font-weight: 700; }
 .news table td:first-child { color: var(--global-text-color-light); white-space: nowrap; }
+
+/* Pills transparent (2026-12-29): date badges and keyword badges carry no
+   fill in either theme; text only, separated by spacing. */
+.cv .badge.danger-color-dark,
+html[data-theme="dark"] .cv .badge.danger-color-dark {
+  background-color: transparent !important;
+  border: none;
+}
+.kw-badge { background-color: transparent; padding-left: 0; padding-right: 0.7rem; }
