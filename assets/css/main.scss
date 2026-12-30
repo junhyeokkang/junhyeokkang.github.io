@@ -700,3 +700,25 @@ html[data-theme="dark"] .cv .badge { color: #9a9a9a !important; }
 .cv ul.items li::marker { color: #aaa; }
 .cv .title a, .cv h6 a { color: var(--global-text-color) !important; }
 .cv .card-text li { line-height: 1.55; }
+
+/* Beat theme badge rule (2026-12-30): plain grey date text. */
+.cv .card .list-group-item .badge,
+.cv .card .list-group-item .date-column .badge {
+  background-color: transparent !important;
+  background: transparent !important;
+  color: #888 !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-weight: 500;
+  white-space: nowrap;
+  text-align: right;
+  padding: 0.15rem 0;
+  width: auto;
+  min-width: 0 !important;
+}
+html[data-theme="dark"] .cv .card .list-group-item .badge { color: #9a9a9a !important; }
+.cv .card .list-group-item .date-column { flex: 0 0 178px; max-width: 178px; }
+@media (max-width: 575px) {
+  .cv .card .list-group-item .date-column { flex: none; max-width: none; }
+  .cv .card .list-group-item .badge { text-align: left; }
+}
