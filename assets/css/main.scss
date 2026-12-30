@@ -1,6 +1,7 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
 @charset "utf-8";
 
 /* Built-in Sass modules you’ll likely use across partials */
@@ -726,7 +727,6 @@ html[data-theme="dark"] .cv .card .list-group-item .badge { color: #9a9a9a !impo
 /* Park-style CV (2026-12-30): EB Garamond serif, narrow column,
    small bold headings without rules, dates right-aligned on the
    title line, tight print-like leading. */
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
 .cv, .cv .card-title, .cv h6, .cv .badge, .cv li, .cv p {
   font-family: 'EB Garamond', Garamond, Georgia, serif;
 }
