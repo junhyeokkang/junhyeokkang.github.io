@@ -1,7 +1,21 @@
-# for more options, see https://docs.rendercv.com/user_guide/yaml_input_structure/design/
+# Park-style CV (2026-12-31): Garamond serif, quiet headings, letter page.
 design:
   theme: classic
   page:
-    size: a4
+    size: us-letter
     show_footer: false
     show_top_note: false
+    margins:
+      top: 0.7in
+      bottom: 0.7in
+      left: 1in
+      right: 1in
+  typography:
+    font_family: EB Garamond
+    font_size: 11pt
+    line_spacing: 1.25
+  sections:
+    show_rule: false
+    spacing_between_regular_entries: 0.35cm
+  entries:
+    date_and_location_width: 3.2cm
