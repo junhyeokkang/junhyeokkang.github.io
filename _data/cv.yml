@@ -110,7 +110,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "ICLR 2027 (NeurIPS Workshop on XAI4Science, 2026)"
-        date: ''
         url: https://arxiv.org/abs/2609.12639
       - title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
         authors:
@@ -127,7 +126,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "ICLR 2027"
-        date: ''
         url: https://arxiv.org/abs/2610.16219
       - title: "Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting"
         authors:
@@ -144,7 +142,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI AI4TS Workshop 2027"
-        date: ''
         url: https://arxiv.org/abs/2608.01857
       - title: "ReasonCast: Towards Explainable Time Series Forecasting with Reasoning"
         authors:
@@ -161,7 +158,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI AI4TS Workshop 2027"
-        date: ''
         url: https://arxiv.org/abs/2608.01875
       - title: "When Does Text Help? Predictive Utility for Time-Series Forecasting"
         authors:
@@ -179,7 +175,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI AI4TS Workshop 2027"
-        date: ''
       - title: "Chronos-iEEG: One Frozen Encoder for Every Omni-iEEG Task with Morlet Spectral Features"
         authors:
           - "Sangjun Han"
@@ -197,7 +192,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI MedWM Workshop 2027"
-        date: ''
       - title: "Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs"
         authors:
           - "Seunghan Lee"
@@ -213,7 +207,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI FinFM Workshop (Oral) 2027"
-        date: ''
         url: https://arxiv.org/abs/2610.32181
       - title: "Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs"
         authors:
@@ -230,7 +223,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "AAAI FinFM Workshop 2027"
-        date: ''
         url: https://arxiv.org/abs/2611.26968
       - title: "QUAL: Quantile Alignment Improves Zero-Shot Time-Series Foundation Models"
         authors:
@@ -247,7 +239,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "NeurIPS FMTS Workshop 2026"
-        date: ''
         url: https://arxiv.org/abs/2610.41100
       - title: "Composite Kernel Decomposition of Gaussian Process for Time-Series Foundation Models"
         authors:
@@ -266,7 +257,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "NeurIPS FMTS Workshop 2026"
-        date: ''
         url: https://fmts-workshop.github.io/papers.html
       - title: "PALM: Point-in-Time Adaptation for Financial Language Models"
         authors:
@@ -283,7 +273,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "ICAIF AI4F Workshop 2026"
-        date: ''
         url: https://arxiv.org/abs/2609.30316
       - title: "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days"
         authors:
@@ -301,7 +290,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "ICAIF Market Microstructure Workshop 2026"
-        date: ''
         url: https://arxiv.org/abs/2612.21344
       - title: "Universal Time-Series Representation Learning: A Survey"
         authors:
@@ -315,7 +303,6 @@ cv:
           - "Byunghyun Kim"
           - "Jae-Gil Lee"
         journal: "ACM Computing Surveys 2026"
-        date: ''
         doi: 10.1145/3817600
       - title: "CURE: Cumulative Knowledge Reuse for Efficient Device-Server Hybrid Inference in Vision-Language Models"
         authors:
@@ -325,7 +312,6 @@ cv:
           - "Hwanjun Song"
           - "Jae-Gil Lee"
         journal: "ECCV 2026"
-        date: ''
         doi: 10.1007/978-3-032-37627-5_21
       - title: "Traceable Multi-Agent System for Knowledge-Based Forecasting"
         authors:
@@ -334,7 +320,6 @@ cv:
           - "Hyeokjun Choe*"
           - "Soonyoung Lee"
         journal: "KDD Enterprise AI Agents Workshop (* equal contribution) 2026"
-        date: ''
         url: https://arxiv.org/abs/2608.03339
       - title: "Channel-wise Retrieval for Multivariate Time Series Forecasting"
         authors:
@@ -346,7 +331,6 @@ cv:
           - "Hyeokjun Choe"
           - "Soonyoung Lee"
         journal: "ICASSP (Oral; † corresponding author) 2026"
-        date: ''
         url: https://arxiv.org/abs/2604.05543
       - title: "Large Language Models are Zero-Shot Point-of-Interest Recommenders"
         authors:
@@ -358,7 +342,6 @@ cv:
           - "Patara Trirat"
           - "Jae-Gil Lee"
         journal: "Data Mining and Knowledge Discovery 2025"
-        date: ''
         doi: 10.1007/s10618-025-01148-w
       - title: "Mitigating Source Label Dependency in Time-Series Domain Adaptation under Label Shifts"
         authors:
@@ -367,7 +350,6 @@ cv:
           - "Junhyeok Kang"
           - "Jae-Gil Lee"
         journal: "KDD 2025"
-        date: ''
         doi: 10.1145/3711896.3737050
       - title: "RA-TTA: Retrieval-Augmented Test-Time Adaptation for Vision-Language Models"
         authors:
@@ -378,7 +360,6 @@ cv:
           - "Hwanjun Song"
           - "Jae-Gil Lee"
         journal: "ICLR 2025"
-        date: ''
         url: https://openreview.net/forum?id=V3zobHnS61
       - title: "VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting"
         authors:
@@ -386,7 +367,6 @@ cv:
           - "Yooju Shin"
           - "Jae-Gil Lee"
         journal: "AAAI 2025"
-        date: ''
         url: https://ojs.aaai.org/index.php/AAAI/article/view/33951
       - title: "Multi-view POI-level Cellular Trajectory Reconstruction for Digital Contact Tracing of Infectious Diseases"
         authors:
@@ -396,7 +376,6 @@ cv:
           - "Susik Yoon"
           - "Jae-Gil Lee"
         journal: "ICDM 2022"
-        date: ''
         doi: 10.1109/ICDM54844.2022.00144
       - title: "Hi-COVIDNet: Deep Learning Approach to Predict Inbound COVID-19 Patients and Case Study in South Korea"
         authors:
@@ -409,7 +388,6 @@ cv:
           - "Dongmin Park"
           - "Jae-Gil Lee"
         journal: "KDD (Oral) 2020"
-        date: ''
         doi: 10.1145/3394486.3412864
       - title: "Robust Sequential Variational Autoencoder for Multivariate Time Series Anomaly Detection"
         authors:
@@ -419,7 +397,6 @@ cv:
           - "Jonghwa Kim"
           - "Kyungdeok Seo"
         journal: "IJCAI AI4IoT Workshop 2020"
-        date: ''
     "Publications: Tech Reports":
       - title: "EXAONE Demand 1.0: A Time Series Foundation Model for Demand Forecasting"
         authors:
@@ -436,7 +413,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "LG AI Research Tech Report 2026"
-        date: ''
         url: https://arxiv.org/abs/2609.30880
       - title: "EXAONE Finance 1.0: An Attention-free Time Series Foundation Model for Financial Time Series"
         authors:
@@ -453,7 +429,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "LG AI Research Tech Report 2026"
-        date: ''
         url: https://arxiv.org/abs/2609.04239
       - title: "FinVerse: Financial Time-Series Benchmark"
         authors:
@@ -470,7 +445,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "LG AI Research Tech Report 2026"
-        date: ''
         url: https://arxiv.org/abs/2608.03259
     "Publications: Preprints":
       - title: "VISOR: A Vision-Language Selector for Multimodal Time-Series Forecasting"
@@ -488,7 +462,6 @@ cv:
           - "Soonyoung Lee"
           - "Wonbin Ahn"
         journal: "arXiv preprint 2026"
-        date: ''
         url: https://arxiv.org/abs/2611.31780
       - title: "Adaptive Information Routing for Multimodal Time Series Forecasting"
         authors:
@@ -506,7 +479,6 @@ cv:
           - "Sungdong Yoo"
           - "Soonyoung Lee"
         journal: "arXiv preprint 2025"
-        date: ''
         url: https://arxiv.org/abs/2512.10229
     "Publications: Domestic Conference & Journal":
       - title: "Linear Probing without Pre-Training for Time Series Forecasting"
@@ -516,7 +488,6 @@ cv:
           - "Yeonsu Kim"
           - "Jae-Gil Lee"
         journal: "Korea Computer Congress 2024"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862001
       - title: "Reinforcement Learning for Time Series Forecasting"
         authors:
@@ -526,7 +497,6 @@ cv:
           - "Junhyeok Kang"
           - "Jae-Gil Lee"
         journal: "Korea Computer Congress 2024"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11861987
       - title: "An Empirical Investigation of Deep Learning Models for Defect Classification in Solar Cells Electroluminescence"
         authors:
@@ -537,7 +507,6 @@ cv:
           - "Youngeun Nam"
           - "Jae-Gil Lee"
         journal: "Korea Computer Congress 2023"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488120
       - title: "Group Periodic Pattern Mining Considering Concurrency from Spatio-temporal Trajectories"
         authors:
@@ -548,7 +517,6 @@ cv:
           - "Soyeon Jin"
           - "Sangmin Kim"
         journal: "Database Research 2022"
-        date: ''
       - title: "Contrastive Learning with Segment Supervision for Semi-supervised Time Series Classification"
         authors:
           - "Yooju Shin"
@@ -556,7 +524,6 @@ cv:
           - "Junhyeok Kang"
           - "Sejin Kim"
         journal: "Korea Computer Congress 2022"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11224263
       - title: "ActiveBoostThief: Model Extraction Attack Using Reliable Active Learning"
         authors:
@@ -564,7 +531,6 @@ cv:
           - "Junhyeok Kang"
           - "Jae-Gil Lee"
         journal: "Korea Computer Congress 2021"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583011
       - title: "Deep Grid Embedding using a Road Network Topology for Route Prediction"
         authors:
@@ -573,7 +539,6 @@ cv:
           - "Byeongjin Kim"
           - "Suwon Lee"
         journal: "Database Research 2020"
-        date: ''
       - title: "Anomalous Trajectory Detection Based on Seq2Seq Auto-Encoder"
         authors:
           - "Hyunsoo Kim"
@@ -581,7 +546,6 @@ cv:
           - "Howon Moon"
           - "Jae-Gil Lee"
         journal: "Journal of Korean Society for Geospatial Information Science 2020"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09321697
       - title: "Latent Representation Learning for Autoencoder-based Top-K Recommender System"
         authors:
@@ -589,7 +553,6 @@ cv:
           - "Junhyeok Kang"
           - "Jae-Gil Lee"
         journal: "Journal of KIISE 2020"
-        date: ''
         doi: 10.5626/JOK.2020.47.2.207
       - title: "Analysis of Trajectory Encoding Methodology Analysis Based on Experimental Evaluation for Deep Learning"
         authors:
@@ -597,7 +560,6 @@ cv:
           - "Minseok Kim"
           - "Jae-Gil Lee"
         journal: "KIISE Transactions on Computing Practices 2019"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08762622
       - title: "A Survey on Deep Learning-based Anomaly Detection Models for Time Series Data"
         authors:
@@ -605,7 +567,6 @@ cv:
           - "Junhyeok Kang"
           - "Jae-Gil Lee"
         journal: "Korea Computer Congress 2019"
-        date: ''
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763373
       - title: "Experimental Comparison of Trajectory Encoding Methods for Deep Learning"
         authors:
@@ -613,7 +574,6 @@ cv:
           - "Jae-Gil Lee"
           - "Yoomi Park"
         journal: "Korea Software Congress 2018"
-        date: ''
     Patents:
       - bullet: "**Method and Apparatus of Variate Tokenization for Time Series Forecasting** — Lee, J., **Kang, J.**, Shin, Y. Korean Patent Application No. 10-2024-0152425 (2024)."
       - bullet: "**Method for Generating Pattern Information and Electronic Apparatus Supporting Thereof** — Lee, W., Kim, S., Na, J., **Kang, J.**, Lee, J. Korean Patent Publication No. 10-2024-0057816 (2024)."
