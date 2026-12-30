@@ -109,7 +109,7 @@ cv:
           - "Hwanil Choi"
           - "Soonyoung Lee"
           - "Wonbin Ahn"
-        journal: "ICLR (NeurIPS Workshop on XAI4Science, 2026) 2027"
+        journal: "ICLR 2027 (NeurIPS Workshop on XAI4Science, 2026)"
         date: ''
         url: https://arxiv.org/abs/2609.12639
       - title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
