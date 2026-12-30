@@ -755,3 +755,11 @@ html[data-theme="dark"] .cv .card .list-group-item .badge { color: var(--global-
   .cv .card .list-group-item .badge { text-align: left; }
   .cv .list-group-item .col-md-10 { order: 2; }
 }
+
+/* Uniform bullet indent (2026-12-30): match Projects everywhere. */
+.cv ul.items {
+  list-style: disc !important;
+  margin-left: 0 !important;
+  padding-left: 1.25rem !important;
+}
+.cv ul.items li { padding-left: 0.15rem; }
